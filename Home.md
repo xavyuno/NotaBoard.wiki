@@ -3,17 +3,17 @@ The wiki is currently not updated, everything placed is only meant as a placehol
 
 ## list of stuff i still need to update:
 ### Items
-- notes
-- todo
-- link
-- column
-- board
-- file
-- canvas
+- [ ] notes
+- [ ] todo
+- [ ] link
+- [ ] column
+- [ ] board
+- [ ] file
+- [ ] canvas
 
 ### Boards / sections
-- settings
-- history
+- [ ] settings
+- [ ] history
 ### home page for wiki
-- navigation
-- other stuff i forgot
+- [ ] navigation
+- [ ] other stuff i forgot
