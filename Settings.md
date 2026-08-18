@@ -1,0 +1,1 @@
+Todo: add details about the Settings Board
