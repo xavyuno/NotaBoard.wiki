@@ -30,7 +30,7 @@ Click on the empty text space once and start typing to store any text
 ### Bb code
 ```
 The note supports bb code format allowing for bold, italic, underline, list, etc
-Structure: [CODE] YOUR TEXT [/CODE]                                              (the space is only meant to make the structure clear)
+Structure: [CODE] YOUR TEXT [/CODE]              (the space is only meant to make the structure clear)
 Example of make text bold:
 [b]This text is in bold[/b] will look like:
 List of common codes:
