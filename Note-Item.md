@@ -41,5 +41,7 @@ url=LINK - hyperlink LINK can be any link
 ul - unordered list
 ol - ordered list
 center - centers the text relative to the size of the item
-url=goto:ItemID - go to any item using it's item ID. This uses the url system to interact with items the keyword "goto" is the command and the argument is separated by : making the note item more versatile for directly interacting with items, more commands to come
+url=goto:ItemID - go to any item using it's item ID. 
+This uses the url system to interact with items the keyword "goto" is the command and the argument is separated by : 
+making the note item more versatile for directly interacting with items, more commands to come
 ```
